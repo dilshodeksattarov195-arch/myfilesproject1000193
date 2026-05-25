@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentealculate",
+        "uuid": 1324173,
+        "checksum": "e48jaa"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
